@@ -1,0 +1,19 @@
+# verified-property-workspace-java
+
+> Spring example that verifies company TXT ownership before admitting property employees to workspace metadata.
+
+## What this repository proves
+
+User outcome: Admit an employee only after their company domain passes a TXT ownership check.
+Use case: verified property employee enrollment
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `https://api.infrai.cc`
+
+Infrai capabilities used: dns.domain.add, dns.record.create, dns.domain.verify, auth.user.create
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/property/PropertyWorkspaceServiceTest.java`, `src/test/resources/mockito-extensions/org.mockito.plugins.MockMaker`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
